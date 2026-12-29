@@ -1,6 +1,6 @@
 # Pig Dice Game
 
-**[🌐 View Live Demo](https://mohdkashaf380-sudo.github.io/roll-and-win/)**
+**[🌐 View Live Demo](https://shaikh-kashaf.github.io/roll-and-win/)**
 
 > **Note:** If Chrome shows a **"Dangerous site"** warning, you can click **"Details" → "Visit this unsafe site"** to view my project. This is a **frontend practice project**, not an official Amazon website.
 
